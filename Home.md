@@ -6,3 +6,17 @@ This place will serve as information about what the mod is and what it does.
 ## Mod Information
 * Current Version: v1.4
 * [Changelog](Changelog)
+
+## What this mod does
+
+![](https://i.imgur.com/ktEqoTq.gif)
+
+The image above should give you an idea.
+
+If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it.  If not, an explanation is provided below:
+
+Items can be (dematerialized/broken down) to MP (Materialization Points), and in turn, you can make other items with it. However, there is one catch: You need have "knowledge" of creating the item by dematerializing it for the first time.
+
+To dematerialize an item, drop it on the slot next to the Dematerialize button, and click the button. You can right click the slot to make it turn red, which automatically dematerializes any valid item put in it.
+
+To materialize an item, click it first to select it (indicated by the slot turning red). You can then right click to confirm materializing, and add it to your inventory.
