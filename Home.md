@@ -17,3 +17,11 @@ Items can be (dematerialized/broken down) to MP (Materialization Points), and in
 To dematerialize an item, drop it on the slot next to the Dematerialize button, and click the button. You can right click the slot to make it turn red, which automatically dematerializes any valid item put in it.
 
 To materialize an item, click it first to select it (indicated by the slot turning red). You can then right click to confirm materializing, and add it to your inventory.
+
+## Items
+
+### Creation Orb
+* Crafting material for Material Checks. Dropped by Wyverns with a 10% chance.
+
+### Material Check
+* Opens the Materialization interface. These are tiered and will have better rates depending on the tier.
