@@ -8,11 +8,9 @@ This place will serve as information about what the mod is and what it does.
 * [Changelog](Changelog)
 
 ## What this mod does
-The image below should give you an idea.
+[Click here for a demonstration on how the mod works.](https://imgur.com/ktEqoTq)
 
-![](https://i.imgur.com/ktEqoTq.gif)
-
-If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it.  If not, an explanation is provided below:
+If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it. If not, an explanation is provided below:
 
 Items can be (dematerialized/broken down) to MP (Materialization Points), and in turn, you can make other items with it. However, there is one catch: You need have "knowledge" of creating the item by dematerializing it for the first time.
 
