@@ -8,10 +8,9 @@ This place will serve as information about what the mod is and what it does.
 * [Changelog](Changelog)
 
 ## What this mod does
+The image below should give you an idea.
 
 ![](https://i.imgur.com/ktEqoTq.gif)
-
-The image above should give you an idea.
 
 If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it.  If not, an explanation is provided below:
 
