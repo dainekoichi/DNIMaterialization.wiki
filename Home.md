@@ -18,7 +18,7 @@ To dematerialize an item, drop it on the slot next to the Dematerialize button, 
 
 To materialize an item, click it first to select it (indicated by the slot turning red). You can then right click to confirm materializing, and add it to your inventory.
 
-# Thanks and credits
+## Thanks and credits
 * [PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for the sprites
 
 ***
