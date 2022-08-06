@@ -30,3 +30,9 @@ To materialize an item, click it first to select it (indicated by the slot turni
 
 ### Material Check
 * Opens the Materialization interface. These are tiered and will have better rates depending on the tier.
+
+### Ruined Tome of Creation
+* Craftable into useable Tomes of Creation.
+
+### Tome of Creation
+* Allows you to materialize all items of a specific rarity.
