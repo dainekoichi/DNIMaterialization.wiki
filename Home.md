@@ -4,7 +4,7 @@
 This place will serve as information about what the mod is and what it does.
 
 ## Mod Information
-* Current Version: v1.4
+* Current Version: v2.0
 * [Changelog](Changelog)
 
 ## What this mod does
