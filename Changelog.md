@@ -1,3 +1,13 @@
+### v2.0 | lang v1.0 - tML v2022.7.58.8
+* Migrated to tML 1.4
+* Added Tomes of Creation and corresponding WorldGen
+* Changed mod icon
+
+### v1.4.1
+* Removed debug text when unloaded mod items are trying to be put in the materialization grid
+* Added mechanic to try converting old materialization list into the new one
+* Fixed mod icon
+
 ### v1.4
 * Materialization knowledge now supports mod changes
 * Functional UI changes
