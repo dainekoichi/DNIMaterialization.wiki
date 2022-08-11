@@ -1,5 +1,6 @@
 # What does this mod do?
-[Click here for a demonstration on how the mod works.](https://imgur.com/ktEqoTq)
+
+![](https://i.imgur.com/ktEqoTq.gif)
 
 If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it. If not, an explanation is provided below:
 
