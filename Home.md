@@ -1,6 +1,6 @@
 # What does this mod do?
 
-![](https://i.imgur.com/ktEqoTq.gif)
+![](https://i.imgur.com/ktEqoTq.gifv)
 
 If you're familiar with Minecraft's ProjectEE/EquivalentExchange, that should explain it. If not, an explanation is provided below:
 
