@@ -1,4 +1,25 @@
-### v2.0 | lang v1.0 - tML v2022.7.58.8
+### v2.2
+* Fixed language file - Item names and tooltips should now be loaded on first launch
+* Amount toggling - You can now toggle between materializing 1, 10, or 100 of an item!
+* No more ugly combat text - Spawning items will now use vanilla Terraria methods
+
+### v2.1
+* Autogen Values - Server Config
+  * Material items can now have MP values (fixed values for now)
+  * Can also set if these items will not reward MP when dematerialized (but still cost MP when materializing)
+* Tomes of Creation will now have specific categories (Weapons, Armor, Accessories, Materials, Consumables)
+  * These are still experimental and may change over time
+* New config options related to the above updates (Server & Client)
+* UI Changes
+  * MP values now have numeric formatting
+  * 'Replace List With Tome Contents' Client Config
+    * If On, the whole panel will now have a pale yellow background
+    * If Off, the item slots will instead have the pale yellow background
+
+### v2.0.1
+* Fixed issue with being unable to hold down right click to continuously materialize an item
+
+### v2.0
 * Migrated to tML 1.4
 * Added Tomes of Creation and corresponding WorldGen
 * Changed mod icon
