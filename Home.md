@@ -17,6 +17,7 @@ To materialize an item, click it first to select it (indicated by the slot turni
 
 # Thanks and credits
 * [PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for the sprites
+* People in my Discord server for suggestions
 
 ***
 
