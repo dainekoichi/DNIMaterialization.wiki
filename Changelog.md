@@ -1,3 +1,9 @@
+### v2.3
+* Migrated to tML v2023.6.25.32 - 1.4.4.9
+* Localization overhaul (due to tModLoader update)
+* Provided more server configs for tweaking Autogen Values
+* Made tome crafting easier by greatly reducing and scaling number of Orbs needed per tier/recipe
+
 ### v2.2
 * Fixed language file - Item names and tooltips should now be loaded on first launch
 * Amount toggling - You can now toggle between materializing 1, 10, or 100 of an item!
